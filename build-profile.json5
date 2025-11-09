@@ -1,0 +1,56 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "recorder",
+        "type": "HarmonyOS",
+        "material": {
+          "storeFile": "D:/temp/key/key.p12",
+          "storePassword": "0000001AA15243929A2200C5D97A467C087B8C9C0D7B35EA82FB4E74A80612A7DE748434F95EB5E29BF9",
+          "keyAlias": "recorder",
+          "keyPassword": "0000001A7766A705BF93E3CB23242E537C488AB1ED7AF623C894899D68095FBF55311834B2FB6B630F7C",
+          "signAlg": "SHA256withECDSA",
+          "profile": "D:/temp/key/recorderDebug.p7b",
+          "certpath": "D:/temp/key/recorder.cer"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "recorder",
+        "targetSdkVersion": "4.0.0(10)",
+        "compatibleSdkVersion": "4.0.0(10)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": false
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug"
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}
